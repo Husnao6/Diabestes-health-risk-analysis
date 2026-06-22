@@ -49,5 +49,5 @@ diabetes-risk-factor-analysis/
 ---
 
 ## Author
-Lena  
+Husna Ocmaz
 AI Engineering Student
